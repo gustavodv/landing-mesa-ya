@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserva tu mesa en los mejores restaurantes de la ciudad con Mesa Ya. Fácil, rápido y sin llamadas.">
+  <meta name="author" content="Gustavo">
+  <title>Mesa Ya — Reserva tu mesa al instante</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Mesa Ya - Inicio">
+        <span class="logo-icon" aria-hidden="true">🍽</span>
+        <span class="logo-text">Mesa<strong>Ya</strong></span>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+          <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+          <li><a href="#restaurantes" class="nav-link">Restaurantes</a></li>
+          <li><a href="#reservar" class="nav-link nav-cta-small">Reservar ahora</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menú móvil -->
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Menú móvil" hidden>
+      <ul>
+        <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+        <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+        <li><a href="#restaurantes" class="nav-link">Restaurantes</a></li>
+        <li><a href="#reservar" class="nav-link">Reservar ahora</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">La nueva forma de reservar</p>
+          <h1 id="hero-title" class="hero-title">
+            Tu mesa favorita,<br>
+            <em>lista en segundos.</em>
+          </h1>
+          <p class="hero-desc">
+            Reserva en más de 500 restaurantes de la ciudad sin llamadas, sin esperas y sin complicaciones. Confirma al instante y recibe recordatorios automáticos.
+          </p>
+          <div class="hero-actions">
+            <a href="#reservar" class="btn btn-primary" id="cta-principal">
+              Reservar gratis
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#como-funciona" class="btn btn-ghost">Ver cómo funciona</a>
+          </div>
+          <p class="hero-social-proof">
+            <span aria-hidden="true">⭐⭐⭐⭐⭐</span>
+            <strong>+12.000 reservas</strong> confirmadas este mes
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mockup-card">
+            <div class="mockup-header">
+              <span class="mockup-dot red"></span>
+              <span class="mockup-dot yellow"></span>
+              <span class="mockup-dot green"></span>
+              <span class="mockup-title">Reserva confirmada ✓</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-restaurant">
+                <div class="mockup-img-placeholder"></div>
+                <div class="mockup-info">
+                  <p class="mockup-name">La Bodega del Sur</p>
+                  <p class="mockup-detail">🕖 Hoy, 20:30 h · 2 personas</p>
+                  <p class="mockup-detail">📍 Bellavista, Santiago</p>
+                </div>
+              </div>
+              <div class="mockup-divider"></div>
+              <div class="mockup-tags">
+                <span class="tag">Italiana 🍝</span>
+                <span class="tag">Romántico</span>
+                <span class="tag">Terraza</span>
+              </div>
+              <div class="mockup-badge">Mesa #7 confirmada</div>
+            </div>
+          </div>
+          <div class="mockup-floating floating-1">🔔 Recordatorio en 2 h</div>
+          <div class="mockup-floating floating-2">✅ Sin cargo de cancelación</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOGOS / SOCIAL PROOF ========== -->
+    <section class="logos-strip" aria-label="Restaurantes destacados">
+      <div class="container">
+        <p class="logos-label">Reserva en tus favoritos</p>
+        <ul class="logos-list" role="list">
+          <li>Osaka</li>
+          <li>Bocanáriz</li>
+          <li>Puerto Fuy</li>
+          <li>Etniko</li>
+          <li>99 Restaurante</li>
+          <li>Ambrosía</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== BENEFICIOS ========== -->
+    <section id="beneficios" class="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">¿Por qué Mesa Ya?</p>
+          <h2 id="benefits-title" class="section-title">Todo lo que necesitas<br>para una noche perfecta</h2>
+        </header>
+
+        <ul class="benefits-grid" role="list">
+          <li class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">⚡</div>
+            <h3>Confirmación instantánea</h3>
+            <p>Sin esperar llamadas. Tu reserva queda confirmada en menos de 10 segundos.</p>
+          </li>
+          <li class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🗓</div>
+            <h3>Gestión sin estrés</h3>
+            <p>Modifica o cancela hasta 2 horas antes sin ningún costo. Tú tienes el control.</p>
+          </li>
+          <li class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🔔</div>
+            <h3>Recordatorios inteligentes</h3>
+            <p>Te avisamos el día anterior y una hora antes para que nunca olvides tu reserva.</p>
+          </li>
+          <li class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🍷</div>
+            <h3>+500 restaurantes</h3>
+            <p>De cocina chilena, italiana, japonesa, peruana y más. Encuentra el indicado para ti.</p>
+          </li>
+          <li class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🌟</div>
+            <h3>Reseñas verificadas</h3>
+            <p>Solo opinan quienes realmente fueron. Nada de reseñas falsas ni compradas.</p>
+          </li>
+          <li class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🎁</div>
+            <h3>Beneficios exclusivos</h3>
+            <p>Acumula puntos con cada reserva y canjéalos por descuentos y experiencias.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== CÓMO FUNCIONA ========== -->
+    <section id="como-funciona" class="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Simple y rápido</p>
+          <h2 id="how-title" class="section-title">Reserva en 3 pasos</h2>
+        </header>
+
+        <ol class="steps-list">
+          <li class="step">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-content">
+              <h3>Elige tu restaurante</h3>
+              <p>Filtra por cocina, zona, precio o valoración. Encuentra exactamente lo que buscas.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-content">
+              <h3>Selecciona fecha y hora</h3>
+              <p>Ve la disponibilidad en tiempo real. Sin sorpresas, sin "llame mañana".</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-content">
+              <h3>¡Listo, disfruta!</h3>
+              <p>Recibe tu confirmación al instante y preséntate directo a tu mesa.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== RESTAURANTES DESTACADOS ========== -->
+    <section id="restaurantes" class="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Destacados de esta semana</p>
+          <h2 id="featured-title" class="section-title">Los más reservados</h2>
+        </header>
+
+        <ul class="cards-grid" role="list">
+          <li class="restaurant-card">
+            <div class="card-img card-img-1" role="img" aria-label="Foto de La Bodega del Sur"></div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3 class="card-name">La Bodega del Sur</h3>
+                <span class="card-rating" aria-label="4.9 de 5 estrellas">⭐ 4.9</span>
+              </div>
+              <p class="card-meta">Italiana · Bellavista · $$</p>
+              <p class="card-desc">Pasta fresca, vinos naturales y una terraza que enamora. Perfecta para ocasiones especiales.</p>
+              <a href="#reservar" class="btn btn-card">Reservar</a>
+            </div>
+          </li>
+          <li class="restaurant-card">
+            <div class="card-img card-img-2" role="img" aria-label="Foto de Nikkei House"></div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3 class="card-name">Nikkei House</h3>
+                <span class="card-rating" aria-label="4.8 de 5 estrellas">⭐ 4.8</span>
+              </div>
+              <p class="card-meta">Peruano-Japonesa · Las Condes · $$$</p>
+              <p class="card-desc">La fusión más aclamada de la ciudad. Ceviches, tiraditos y makis de autor.</p>
+              <a href="#reservar" class="btn btn-card">Reservar</a>
+            </div>
+          </li>
+          <li class="restaurant-card">
+            <div class="card-img card-img-3" role="img" aria-label="Foto de El Fogón Chileno"></div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3 class="card-name">El Fogón Chileno</h3>
+                <span class="card-rating" aria-label="4.7 de 5 estrellas">⭐ 4.7</span>
+              </div>
+              <p class="card-meta">Chilena · Barrio Italia · $</p>
+              <p class="card-desc">Cocina chilena de raíz, ingredientes locales y precios que sorprenden. Favorito del barrio.</p>
+              <a href="#reservar" class="btn btn-card">Reservar</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== CTA PRINCIPAL ========== -->
+    <section id="reservar" class="cta-section" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div class="cta-content">
+          <h2 id="cta-title" class="cta-title">¿Listo para reservar<br>tu próxima experiencia?</h2>
+          <p class="cta-desc">Únete gratis. Sin tarjeta de crédito. Sin compromisos.</p>
+          <form class="cta-form" aria-label="Formulario de reserva rápida" novalidate>
+            <div class="form-group">
+              <label for="email" class="sr-only">Tu correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="tu@correo.cl"
+                autocomplete="email"
+                required
+                aria-required="true"
+              >
+              <button type="submit" class="btn btn-primary btn-submit">
+                Empezar gratis
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <p class="form-note">🔒 Tus datos están seguros. Nunca spam.</p>
+          </form>
+        </div>
+        <div class="cta-decoration" aria-hidden="true">
+          <div class="deco-circle c1"></div>
+          <div class="deco-circle c2"></div>
+          <span class="deco-emoji">🍽</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo" aria-label="Mesa Ya - Volver al inicio">
+          <span aria-hidden="true">🍽</span>
+          <span>Mesa<strong>Ya</strong></span>
+        </a>
+        <p>Reservas inteligentes para experiencias memorables.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#restaurantes">Restaurantes</a></li>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+        </ul>
+      </nav>
+
+      <p class="footer-copy">&copy; 2025 MesaYa · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
